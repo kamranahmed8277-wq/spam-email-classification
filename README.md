@@ -56,9 +56,9 @@ git clone https://github.com/kamranahmed8277-wq/spam-email-classification.git
 
 📊 Sample Output
 
-Model Accuracy: 0.96
+Model Accuracy: 0.97
 Email: Hey, are we meeting tomorrow?
-Prediction: NOT SPAM
+Prediction: NOT SPAM (96.85%)
 
 🔥 Next Steps / Enhancements
 Deploy as web app using Streamlit
