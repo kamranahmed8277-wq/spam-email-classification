@@ -45,7 +45,7 @@ def predict_email(model, vectorizer, email):
     spam_prob = probabilities[0]  # Probability of SPAM (class 0)
     ham_prob = probabilities[1]  # Probability of NOT SPAM (class 1)
 
-    if spam_prob > ham_prob:
-        return f"SPAM ({spam_prob * 100:.2f}%)"
+     if spam_prob > ham_prob:
+        return f"SPAM: {spam_prob * 100:.2f}% | NOT SPAM: {ham_prob * 100:.2f}%"
     else:
-        return f"NOT SPAM ({ham_prob * 100:.2f}%)"
+        return f"SPAM: {spam_prob*100:.2f}% | NOT SPAM: {ham_prob*100:.2f}%"
