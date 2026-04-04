@@ -48,4 +48,4 @@ Expand dataset for better accuracy
 👨‍💻 Author
 
 Kamran Ahmed
-Aspiring AI/ML Engineer | Python | NLP |  Machine Learning
+Aspiring AI/ML Engineer | Python | NLP | Machine Learning
