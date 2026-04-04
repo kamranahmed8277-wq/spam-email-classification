@@ -34,6 +34,18 @@ def evaluate_model(model, X_test, Y_test):
     return accuracy
 
 def predict_email(model, vectorizer, email):
+    if email.strip() == "":
+        return "Invalid input (empty email)"
+
     features = vectorizer.transform([email])
-    prediction = model.predict(features)
-    return "SPAM" if prediction[0] == 0 else "NOT SPAM"
+
+    # Get probability scores
+    probabilities = model.predict_proba(features)[0]
+
+    spam_prob = probabilities[0]  # Probability of SPAM (class 0)
+    ham_prob = probabilities[1]  # Probability of NOT SPAM (class 1)
+
+    if spam_prob > ham_prob:
+        return f"SPAM ({spam_prob * 100:.2f}%)"
+    else:
+        return f"NOT SPAM ({ham_prob * 100:.2f}%)"
