@@ -34,17 +34,15 @@ spam-email-classification/
 │── README.md                # Project explanation
 │── .gitignore               # Ignore unnecessary files
 
-📊 Dataset Source
 
+📊 Dataset Source
 CSV file: mail_data.csv
 
 Columns:
-
 Message → Email text
 Category → Label (spam=0, ham=1)
 
 ▶️ How to Run
-
 Clone the repository:
 git clone https://github.com/kamranahmed8277-wq/spam-email-classification.git
 
@@ -57,6 +55,7 @@ git clone https://github.com/kamranahmed8277-wq/spam-email-classification.git
 3.Test with your own email text inside main.py.
 
 📊 Sample Output
+
 Model Accuracy: 0.96
 Email: Hey, are we meeting tomorrow?
 Prediction: NOT SPAM
@@ -68,5 +67,6 @@ Include confusion matrix & ROC curve visualization
 Expand dataset for better accuracy
 
 👨‍💻 Author
+
 Kamran Ahmed
 Aspiring AI/ML Engineer | Python | NLP | Machine Learning
